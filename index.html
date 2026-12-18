@@ -1,41 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>DeliveryPro</title>
-<link rel="stylesheet" href="style.css">
+<title>Food Delivery</title>
+<style>
+body{font-family:Arial;margin:0;background:#fff3e0}
+header{background:#e65100;color:white;padding:15px;text-align:center}
+nav{background:#bf360c;padding:10px;text-align:center}
+nav a{color:white;margin:15px;text-decoration:none;font-weight:bold}
+.hero{text-align:center;padding:50px}
+button{background:#e65100;color:white;padding:12px 25px;border:none;border-radius:5px;font-size:16px;cursor:pointer}
+.foods{display:flex;justify-content:center;gap:20px;padding:20px;flex-wrap:wrap}
+.card{background:white;padding:20px;border-radius:10px;width:180px;text-align:center;box-shadow:0 2px 5px gray}
+footer{background:#333;color:white;text-align:center;padding:15px;margin-top:40px}
+</style>
 </head>
 <body>
-<nav class="sidebar">
-<h1>DeliveryPro</h1>
-<ul>
-<li><a href="#dashboard">Dashboard</a></li>
-<li><a href="#orders">Orders</a></li>
-<li><a href="#restaurants">Restaurants</a></li>
-<li><a href="#delivery-partners">Delivery Partners</a></li>
-<li><a href="#tracking">Live Tracking</a></li>
-<li><a href="#payments">Payments</a></li>
-<li><a href="#customers">Customers</a></li>
-<li><a href="#reviews">Reviews</a></li>
-<li><a href="#reports">Reports</a></li>
-</ul>
+<header><h1>🍔 Foodie Delivery</h1><p>Hot & Fresh Food At Your Door</p></header>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="login.html">Login</a>
 </nav>
-
-<main>
-<header>
-<h2>Dashboard</h2>
-<button>+ New Order</button>
-</header>
-
-<section id="dashboard">Dashboard - Total Orders 1248</section>
-<section id="orders">Orders - Order list inge varum</section>
-<section id="restaurants">Restaurants</section>
-<section id="delivery-partners">Delivery Partners</section>
-<section id="tracking">Live Tracking</section>
-<section id="payments">Payments</section>
-<section id="customers">Customers</section>
-<section id="reviews">Reviews</section>
-<section id="reports">Reports</section>
-</main>
-<script src="script.js"></script>
+<div class="hero">
+<h2>Delicious Food Delivered Fast!</h2>
+<p>Order your favourite food from home</p>
+<a href="menu.html"><button>Order Now</button></a>
+</div>
+<h2 style="text-align:center">Popular Foods</h2>
+<div class="foods">
+<div class="card"><h3>🍕 Pizza</h3><p>Rs.299</p><a href="menu.html"><button>View Menu</button></a></div>
+<div class="card"><h3>🍔 Burger</h3><p>Rs.149</p><a href="menu.html"><button>View Menu</button></a></div>
+<div class="card"><h3>🍗 Biryani</h3><p>Rs.249</p><a href="menu.html"><button>View Menu</button></a></div>
+</div>
+<footer><p>© 2026 Foodie Delivery | Contact: foodie@gmail.com</p></footer>
 </body>
 </html>
